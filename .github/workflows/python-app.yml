@@ -29,9 +29,9 @@ jobs:
         pip install ruff mypy pytest
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Check with ruff and mypy
-        run: |
-          ruff check
-          mypy .
+      run: |
+        ruff check
+        mypy .
     - name: Test with pytest
       run: |
         pytest

@@ -1,5 +1,6 @@
 from rules import is_password_valid, is_valid_age
 
+
 def test_is_valid_age():
     #Arrange
     age1 = 13

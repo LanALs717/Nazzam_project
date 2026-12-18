@@ -2,11 +2,11 @@
 Nazzam is a scheduling and task-tracking platform for students and teachers that helps detect deadline conflicts, with Python validation rules and unit tests in this repository.
 
 ## How to use it
-1. Clone the repository and open the project folder.
+1. Open Nazzam to access the scheduling and task-tracking platform.
 
-2. Import the validation functions from `rules.py` as needed.
+2. Add your tasks, deadlines, and scheduled activities.
 
-3. Run `pytest` to run the unit tests in `test_rules.py`.
+3. Review your schedule to identify potential deadline conflicts
 
 ## How to add a change
 1. Create a new branch from `main` for your change.
